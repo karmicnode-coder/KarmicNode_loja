@@ -37,9 +37,85 @@
 <link rel="stylesheet" href="store/theme.css?v=m20">
 <link rel="stylesheet" href="store/maison.css?v=m21">
 <link rel="stylesheet" href="store/checkout-v3.css?v=m20">
+<style>
+  /* Estilo mínimo só para o conteúdo de reserva (pré-React) abaixo — desaparece assim que o React monta. */
+  #root>header{display:flex;align-items:center;gap:24px;padding:18px 24px;border-bottom:1px solid #251C1D}
+  #root>header nav{display:flex;gap:18px;flex-wrap:wrap}
+  #root>header nav a{color:#CBBFB1;text-decoration:none;font-size:14px}
+  #root>main{max-width:860px;margin:0 auto;padding:40px 24px;color:#F4EEE6}
+  #root>main h1{font-size:34px;margin:0 0 14px}
+  #root>main h2{font-size:20px;margin:36px 0 10px;color:#C9A15B}
+  #root>main a{color:#F4EEE6}
+  #root>footer{text-align:center;padding:30px 24px;color:#8F8579;font-size:13px;border-top:1px solid #251C1D}
+  #root>footer nav{display:flex;gap:16px;justify-content:center;margin:10px 0}
+  #root>footer a{color:#CBBFB1}
+</style>
 </head>
 <body>
-<div id="root"></div>
+<!-- ═══════════════════════════════════════════════════════════════════════
+     Conteúdo visível ANTES do JavaScript carregar.
+     Esta loja é construída em React (o que vês normalmente só aparece depois
+     do JavaScript correr no teu browser). Isso é invisível para quem navega
+     normalmente, mas significa que qualquer ferramenta que apenas LÊ o HTML
+     (motores de busca, pré-visualizações de link, leitores/clonadores de
+     site automáticos) via só uma página vazia — e é exatamente isso que
+     estava a acontecer. Este bloco dá-lhes texto e ligações reais para ler.
+     Assim que o React arranca, substitui isto pela loja interativa completa
+     — ninguém com JavaScript ligado chega a ver este bloco. ═══════════════ -->
+<div id="root">
+  <header>
+    <a href="#/"><img src="assets/logo-mark.png" alt="Karmic Node" width="40" height="40"></a>
+    <nav aria-label="Navegação principal">
+      <a href="#/">Início</a>
+      <a href="#/loja/roupa">Roupa</a>
+      <a href="#/loja/acessorios">Acessórios</a>
+      <a href="#/personalizar">Personalizar</a>
+      <a href="#/black-friday">Black Friday</a>
+      <a href="#/conta">A minha conta</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Karmic Node — roupa e acessórios, feitos para durar</h1>
+    <p>Algodão pesado, pele verdadeira e cortes que não passam de moda. Peças lisas ou personalizadas com bordado e impressão, acabadas à mão no Cartaxo, Portugal.</p>
+    <p><a href="#/loja/roupa">Comprar roupa</a> · <a href="#/loja?f=novo">Ver novidades</a> · <a href="#/personalizar">Personalizar uma peça</a></p>
+    <section>
+      <h2>Loja</h2>
+      <ul>
+        <li><a href="#/loja/roupa">Roupa — básicos de algodão, casacos e calças de corte limpo</a></li>
+        <li><a href="#/loja/acessorios">Acessórios — ténis em pele, bonés, carteiras e mochilas</a></li>
+        <li><a href="#/loja">Toda a loja</a></li>
+        <li><a href="#/black-friday">Black Friday — até −25% em peças selecionadas</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Personalizar</h2>
+      <p>Escreve um nome, desenha um monograma ou carrega o teu logótipo. Cada design é bordado à mão e enviamos uma prova por email antes de avançar.</p>
+      <ul>
+        <li><a href="#/personalizar?p=kn-001">Personalizar T-shirt</a></li>
+        <li><a href="#/personalizar?p=kn-005">Personalizar Hoodie</a></li>
+        <li><a href="#/personalizar?p=kn-016">Personalizar Boné</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Porquê comprar na Karmic Node</h2>
+      <ul>
+        <li>Envio em 24h e portes grátis acima de 60€</li>
+        <li>Devoluções grátis até 30 dias</li>
+        <li>Pagamento seguro — MB WAY, Multibanco, cartão</li>
+        <li>Acabamento feito à mão no Cartaxo, Portugal</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>Karmic Node — roupa e acessórios, lisos ou personalizados por ti, acabados à mão no Cartaxo.</p>
+    <nav aria-label="Rodapé">
+      <a href="#/ajuda">Ajuda</a>
+      <a href="#/favoritos">Favoritos</a>
+      <a href="/login/">Entrar / Criar conta</a>
+    </nav>
+    <p>© 2026 Karmic Node — Feito no Cartaxo, Portugal</p>
+  </footer>
+</div>
 <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
 <script src="store/products.js?v=m20"></script>
